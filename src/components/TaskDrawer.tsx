@@ -1,8 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { X, Send, Reply } from 'lucide-react';
-import { Task } from '../data/mockData';
+import { X, Send } from 'lucide-react';
+import type { Task, TaskStatus } from '../data/mockData';
 import { useAppContext } from '../context/AppContext';
-import { TaskStatus } from '../data/mockData';
 
 interface TaskDrawerProps {
   task: Task;

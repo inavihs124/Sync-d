@@ -15,13 +15,14 @@ export const WinsFeed: React.FC = () => {
     const newest = doneTasks[doneTasks.length - 1];
     if (newest && !fired.current.has(newest.id)) {
       fired.current.add(newest.id);
-      confetti({
+      void confetti({
         particleCount: 120,
         spread: 80,
         origin: { y: 0.5 },
         colors: ['#8b5cf6', '#06b6d4', '#f59e0b', '#10b981'],
       });
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [doneTasks.length]);
 
   return (

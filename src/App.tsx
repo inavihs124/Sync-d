@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Sidebar } from './components/Sidebar';
 import { Header } from './components/Header';
 import { TaskBoard } from './components/TaskBoard';
@@ -7,7 +7,6 @@ import { AIStandup } from './components/AIStandup';
 import { NotificationsPanel } from './components/NotificationsPanel';
 import { SettingsPanel } from './components/SettingsPanel';
 import { AppProvider, useAppContext } from './context/AppContext';
-import { useState } from 'react';
 
 const PAGE_TITLES: Record<string, string> = {
   dashboard: 'Gamified Task Board',
